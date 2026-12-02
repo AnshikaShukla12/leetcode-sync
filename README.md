@@ -23,6 +23,7 @@
 | [0136-single-number](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0136-single-number/) | Easy |
 | [0240-search-a-2d-matrix-ii](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0905-sort-array-by-parity/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -50,6 +51,7 @@
 | [0001-two-sum](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0001-two-sum/) | Easy |
 | [0041-first-missing-positive](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0041-first-missing-positive/) | Hard |
 | [0073-set-matrix-zeroes](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
@@ -82,6 +84,7 @@
 | [0016-3sum-closest](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0016-3sum-closest/) | Medium |
 | [0047-permutations-ii](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0047-permutations-ii/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0905-sort-array-by-parity/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2333-minimum-sum-of-squared-difference](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
@@ -186,6 +189,7 @@
 | [0043-multiply-strings](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0043-multiply-strings/) | Medium |
 | [0058-length-of-last-word](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0058-length-of-last-word/) | Easy |
 | [0067-add-binary](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0067-add-binary/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2409-count-days-spent-together/) | Easy |
@@ -242,10 +246,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0112-path-sum](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0112-path-sum/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0112-path-sum](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0112-path-sum/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -283,4 +289,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1201-ugly-number-iii/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1202-smallest-string-with-swaps/) | Medium |
 <!---LeetCode Topics End-->
