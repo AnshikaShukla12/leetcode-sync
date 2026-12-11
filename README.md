@@ -84,6 +84,7 @@
 | [0905-sort-array-by-parity](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0905-sort-array-by-parity/) | Easy |
 | [3643-flip-square-submatrix-vertically](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -208,6 +209,7 @@
 | [3407-substring-matching-pattern](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3407-substring-matching-pattern/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
