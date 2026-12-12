@@ -46,6 +46,7 @@
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3627-maximum-median-sum-of-subsequences-of-size-3/) | Medium |
 | [3643-flip-square-submatrix-vertically](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -100,6 +101,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3627-maximum-median-sum-of-subsequences-of-size-3/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -132,6 +134,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3627-maximum-median-sum-of-subsequences-of-size-3/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -169,6 +172,7 @@
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3627-maximum-median-sum-of-subsequences-of-size-3/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Game Theory
