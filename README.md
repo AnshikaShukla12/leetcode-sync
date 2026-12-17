@@ -50,6 +50,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -196,6 +197,7 @@
 | ------- | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
