@@ -69,6 +69,7 @@
 | [2301-match-substring-after-replacement](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -105,6 +106,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2333-minimum-sum-of-squared-difference](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3107-minimum-operations-to-make-median-of-array-equal-to-k/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3627-maximum-median-sum-of-subsequences-of-size-3/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
@@ -181,6 +183,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3107-minimum-operations-to-make-median-of-array-equal-to-k/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3627-maximum-median-sum-of-subsequences-of-size-3/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
@@ -227,6 +230,7 @@
 | [2301-match-substring-after-replacement](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2409-count-days-spent-together/) | Easy |
 | [3407-substring-matching-pattern](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3407-substring-matching-pattern/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3983-subsequence-after-one-replacement/) | Medium |
@@ -374,4 +378,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 <!---LeetCode Topics End-->
