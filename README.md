@@ -135,6 +135,7 @@
 | [0066-plus-one](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0066-plus-one/) | Easy |
 | [0067-add-binary](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0067-add-binary/) | Easy |
 | [0233-number-of-digit-one](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0233-number-of-digit-one/) | Hard |
+| [0319-bulb-switcher](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0319-bulb-switcher/) | Medium |
 | [0367-valid-perfect-square](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0367-valid-perfect-square/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [1201-ugly-number-iii](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1201-ugly-number-iii/) | Medium |
@@ -382,4 +383,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
