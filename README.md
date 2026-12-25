@@ -78,6 +78,7 @@
 | [0067-add-binary](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0067-add-binary/) | Easy |
 | [0090-subsets-ii](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0090-subsets-ii/) | Medium |
 | [0136-single-number](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0136-single-number/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1720-decode-xored-array](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1720-decode-xored-array/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
@@ -138,6 +139,7 @@
 | [0319-bulb-switcher](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0319-bulb-switcher/) | Medium |
 | [0367-valid-perfect-square](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0367-valid-perfect-square/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0633-sum-of-square-numbers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1201-ugly-number-iii/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
@@ -290,6 +292,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0112-path-sum](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0112-path-sum/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1992-find-all-groups-of-farmland](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -298,6 +301,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0112-path-sum](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0112-path-sum/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1992-find-all-groups-of-farmland](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1992-find-all-groups-of-farmland/) | Medium |
