@@ -31,6 +31,7 @@
 | [1720-decode-xored-array](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1720-decode-xored-array/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -67,6 +68,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
@@ -233,6 +235,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -395,6 +398,7 @@
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshikaShukla12/leetcode-sync/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
